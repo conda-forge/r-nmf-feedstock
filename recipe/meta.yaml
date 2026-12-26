@@ -3,7 +3,7 @@
 
 package:
   name: r-nmf
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: NMF_{{ version }}.tar.gz
@@ -15,7 +15,7 @@ source:
     - patches/0001-support-strict-r-headers.patch
 
 build:
-  number: 1008
+  number: 1009
   skip: true  # [win32]
   rpaths:
     - lib/R/lib/
